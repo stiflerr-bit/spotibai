@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎶 Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">🎵</div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Search</a>
+            <a href="#">Your Library</a>
+        </nav>
+    </div>
+
+    <main class="main-content">
+        <h2>Made for You</h2>
+        <div class="song-card" onclick="playSong(0)">
+            <div class="card-image">🎧</div>
+            <h4>David</h4>
+            <p>Artist 1</p>
+        </div>
+
+        <div class="song-card" onclick="playSong(1)">
+            <div class="card-image">🎧</div>
+            <h4>Tohans</h4>
+            <p>Artist 2</p>
+        </div>
+
+        <div class="song-card" onclick="playSong(2)">
+            <div class="card-image">🎧</div>
+            <h4>Quitid</h4>
+            <p>Artist 3</p>
+        </div>
+    </main>
+
+    <audio id="audioPlayer">
+
+    <div class="player-bar">
+        <div class="now-playing">
+            <div class="mini-album">🎶</div>
+            <div>
+                <strong id="currentSong">No song playing</strong>
+                <p id="currentArtist"></p>
+            </div>
+        </div>
+        <div class="controls">
+            <button onclick="prevSong()" class="control-btn">⏮</button>
+            <button onclick="togglePlay()" class="play-btn">▶</button>
+            <button onclick="nextSong()" class="control-btn">⏭</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
